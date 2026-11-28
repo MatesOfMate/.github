@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c9a9c7c2373b643d6b6a91bf71a3c3df",
+    "content-hash": "1ca4c391ad79d1784e552b1f1ac873ee",
     "packages": [
         {
             "name": "psr/cache",
@@ -2559,12 +2559,12 @@
             "dist": {
                 "type": "path",
                 "url": "../src/composer-extension",
-                "reference": "e57c83f5c787fcca4f267eb6ddf1b0d5e2a3f75c"
+                "reference": "548a49a89ce4bb47728702a5e82865336d1778f7"
             },
             "require": {
                 "matesofmate/common": "^0.7",
                 "php": ">=8.2",
-                "symfony/ai-mate": "^0.13 || dev-main",
+                "symfony/ai-mate": "^0.13 || ^0.14 || ^0.15 || ^1.0.0-BETA1 || dev-main",
                 "symfony/finder": "^5.4|^6.4|^7.3|^8.0",
                 "symfony/process": "^5.4|^6.4|^7.3|^8.0"
             },
@@ -2651,13 +2651,13 @@
             "dist": {
                 "type": "path",
                 "url": "../src/phpstan-extension",
-                "reference": "7abd57a90f0ca6140514dee92b4e98d164c46ea8"
+                "reference": "8786bbd92eda3a72f4035a1f1c7a5af928c3baa0"
             },
             "require": {
                 "matesofmate/common": "^0.7",
                 "php": ">=8.2",
                 "phpstan/phpstan": "^2.0",
-                "symfony/ai-mate": "^0.13 || dev-main",
+                "symfony/ai-mate": "^0.13 || ^0.14 || ^0.15 || ^1.0.0-BETA1 || dev-main",
                 "symfony/process": "^6.4|^7.0|^8.0"
             },
             "require-dev": {
@@ -2742,12 +2742,12 @@
             "dist": {
                 "type": "path",
                 "url": "../src/phpunit-extension",
-                "reference": "c629dade948f587bb8ea1a989d6180eae67c37c0"
+                "reference": "f05318517b06a25e8d1fde44738c93d9d0dd7239"
             },
             "require": {
                 "matesofmate/common": "^0.7",
                 "php": ">=8.2",
-                "symfony/ai-mate": "^0.13 || dev-main",
+                "symfony/ai-mate": "^0.13 || ^0.14 || ^0.15 || ^1.0.0-BETA1 || dev-main",
                 "symfony/finder": "^5.4|^6.4|^7.3|^8.0",
                 "symfony/process": "^5.4|^6.4|^7.3|^8.0"
             },
@@ -2835,12 +2835,12 @@
             "dist": {
                 "type": "path",
                 "url": "../src/rector-extension",
-                "reference": "db735f1303aaec1045b7553766eb067f3141a0bf"
+                "reference": "e33c3f29b156007fc5c1450805231e4e8e984f9e"
             },
             "require": {
                 "matesofmate/common": "^0.7",
                 "php": ">=8.2",
-                "symfony/ai-mate": "^0.13 || dev-main",
+                "symfony/ai-mate": "^0.13 || ^0.14 || ^0.15 || ^1.0.0-BETA1 || dev-main",
                 "symfony/process": "^6.4|^7.0|^8.0"
             },
             "require-dev": {

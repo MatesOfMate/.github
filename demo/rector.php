@@ -31,7 +31,6 @@ return RectorConfig::configure()
         LevelSetList::UP_TO_PHP_84,
         SetList::CODE_QUALITY,
         SetList::DEAD_CODE,
-        SetList::EARLY_RETURN,
         SetList::TYPE_DECLARATION,
         PHPUnitSetList::COMPOSER_BASED,
     ]);

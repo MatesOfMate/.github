@@ -10,7 +10,7 @@ This package provides PHPUnit execution and discovery tools for Symfony Mate usi
 
 - initialize projects with `vendor/bin/mate init`
 - current Mate setups auto-discover extensions after install and update
-- `vendor/bin/mate discover` refreshes extension state and generated instructions
+- `vendor/bin/mate discover` refreshes discovery and installs the skills
 - run tools from the CLI with `vendor/bin/mate tools:call <tool> --<param>=<value>`
 - `vendor/bin/mate debug:extensions` and `vendor/bin/mate debug:capabilities` are the primary troubleshooting commands
 

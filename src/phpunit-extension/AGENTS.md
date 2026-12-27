@@ -17,7 +17,7 @@ Maintain a package-specific Mate extension for PHPUnit workflows. Keep docs grou
 
 1. update the relevant capability, runner, parser, formatter, or discovery code
 2. update tests
-3. update README and `INSTRUCTIONS.md`
+3. update README and the skills
 4. run `composer test` and `composer lint`
 
 ## Commit Messages

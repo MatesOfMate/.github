@@ -11,6 +11,8 @@ Runs PHPUnit through Mate's CLI and returns the parsed JUnit result instead of P
 - `phpunit-list-tests` (opt `directory`): discovered tests as `{file, class, method}`, scanning the `<directory>` entries of the detected configuration, or `tests` when there is none.
 - `phpunit-run-detail` (req `id`; opt `group`, `test`, `raw`): the full messages behind a grouped `phpunit-run` result, read back from the cached run rather than by running the suite again.
 
+Use them instead of `vendor/bin/phpunit`: failures come back grouped by cause, and the run is cached, so reading details does not cost a second suite execution.
+
 These commands accept `--format`: `json` to parse the result, `toon` (when `helgesverre/toon` is installed) for the smallest context footprint.
 
 ## Workflow

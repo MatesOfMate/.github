@@ -17,7 +17,7 @@ Current workflow assumptions:
 
 - projects are initialized with `vendor/bin/mate init`
 - Composer install and update handle extension discovery in current Mate setups
-- `vendor/bin/mate discover` refreshes discovery state and regenerates `mate/AGENT_INSTRUCTIONS.md`
+- `vendor/bin/mate discover` refreshes discovery state and installs the skills
 - tools are invoked from the CLI with `mate tools:call <tool> --<param>=<value>`
 - debugging commands include `mate debug:capabilities`, `mate debug:extensions`, and `mate tools:*`
 
@@ -37,7 +37,6 @@ vendor/bin/mate debug:extensions
 - `src/Capability/ExampleTool.php` demonstrates a tool
 - `src/Capability/ExampleResource.php` demonstrates a resource
 - `config/config.php` registers services
-- `INSTRUCTIONS.md` demonstrates concise agent guidance
 - `skills/example-workflow/SKILL.md` demonstrates an Agent Skill
 
 ## Skills
@@ -89,7 +88,7 @@ The template must be clean out of the box.
 
 When updating this template:
 
-1. keep `README.md`, `CLAUDE.md`, `AGENTS.md`, and `INSTRUCTIONS.md` mutually consistent
+1. keep `README.md`, `CLAUDE.md`, `AGENTS.md`, and the skills mutually consistent
 2. keep examples aligned with real package conventions in this monorepo
 3. prefer concrete capability examples over placeholder prose
 4. prefer flexible tool shapes over near-duplicate tool variants

@@ -17,7 +17,7 @@ Maintain a package-specific Mate extension for PHPStan workflows. Keep package d
 
 1. update capability, runner, parser, formatter, or config code
 2. update tests
-3. update README and `INSTRUCTIONS.md`
+3. update README and the skills
 4. run `composer test` and `composer lint`
 
 ## Commit Messages

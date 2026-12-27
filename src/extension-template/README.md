@@ -17,7 +17,7 @@ This template is aligned with the current `symfony/ai-mate` `0.13.x` workflow an
 - initialize projects with `vendor/bin/mate init`
 - extension discovery is handled automatically on Composer install and update in current Mate setups
 - `mate/extensions.php` controls which discovered extensions are enabled
-- `vendor/bin/mate discover` still refreshes discovery state and regenerates agent instruction artifacts
+- `vendor/bin/mate discover` still refreshes discovery state and installs the skills
 - tools and resources are invoked through the `vendor/bin/mate` CLI, not an MCP server
 
 Useful Mate commands while developing:
@@ -64,7 +64,7 @@ composer require --dev matesofmate/your-extension
 vendor/bin/mate init
 ```
 
-In current Mate setups, extension discovery is handled automatically after install and update. Run `vendor/bin/mate discover` when you want to refresh generated instruction artifacts or re-scan the project manually.
+In current Mate setups, extension discovery is handled automatically after install and update. Run `vendor/bin/mate discover` when you want to reinstall the skills or re-scan the project manually.
 
 Coding agents call the tools through the `vendor/bin/mate` CLI:
 
@@ -191,12 +191,6 @@ return static function (ContainerConfigurator $container): void {
 };
 ```
 
-## Agent Instructions
-
-`INSTRUCTIONS.md` should help AI agents map common user intents to your capabilities. Keep it short, concrete, and focused on when to use your tools instead of CLI commands.
-
-Current Mate workflows also materialize aggregated instructions into `mate/AGENT_INSTRUCTIONS.md` and maintain a managed Mate block in the project `AGENTS.md` when discovery is refreshed.
-
 ## Agent Skills
 
 `skills/<name>/SKILL.md` holds the skills your extension ships. Declare the directory once:
@@ -213,7 +207,7 @@ Current Mate workflows also materialize aggregated instructions into `mate/AGENT
 
 Mate installs each skill into the consuming project as `mate-<name>`, so prefix the name with your framework to keep it unique. The front matter `name` must match the directory name, and the `description` must say when the skill applies, because that is all an agent reads before deciding to open it.
 
-`INSTRUCTIONS.md` maps intents to tools. A skill goes further: which tool comes first, how to read the payload, what a specific error means, and what not to do. Write down the judgment the tool schema cannot carry.
+Skills are how your tools reach an agent. Every tool needs a mention in a skill. A skill says which command a tool replaces and why, which tool comes first, how to read the payload, what a specific error means, and what not to do. Write down the judgment the tool schema cannot carry.
 
 Follow the shape the Symfony Mate skills use: the tool list first, then `## Workflow`, `## Reading`, `## Failure paths`, and `## Rules` where it earns its place. Commands go inline in backticks rather than in fenced blocks.
 

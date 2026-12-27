@@ -395,7 +395,6 @@ All extensions use the `extra.ai-mate` section in `composer.json`:
         "ai-mate": {
             "scan-dirs": ["src/Capability"],
             "includes": ["config/config.php"],
-            "instructions": "INSTRUCTIONS.md",
             "skills": ["skills"]
         }
     }
@@ -424,6 +423,6 @@ vendor/bin/mate skills:validate
 vendor/bin/mate skills:install
 ```
 
-Where `INSTRUCTIONS.md` maps user intents to tool names, a skill carries the judgment the
-tool schema cannot: call order, how to read the payload, which values look like errors but
+Every tool needs a mention in a skill of its own package. A skill carries the judgment the
+tool schema cannot: which command a tool replaces, call order, how to read the payload, which values look like errors but
 are not, which calls write, and what to do instead of retrying a failed call.

@@ -5,12 +5,14 @@ description: Run PHPStan through Mate and interpret its findings, for the whole 
 
 # PHPStan analysis
 
-Runs PHPStan through Mate's CLI with `--error-format=json` and returns the parsed errors. Two tools and one resource:
+Runs PHPStan through Mate's CLI with `--error-format=json` and returns the parsed errors. Three tools and one resource:
 
 - `phpstan-analyse` (opt `path`, `level`, `configuration`, `mode`): analyses a file, a directory, or the configured project paths.
 - `phpstan-analysis-detail` (req `id`; opt `group`, `file`, `limit`): the individual errors behind a grouped `phpstan-analyse` result, read back from the cached run instead of analysing again.
 - `phpstan-clear-cache` (opt `configuration`): drops the result cache.
 - `phpstan://config`: project root, detected config file, `configured_level`, and the raw config content. `configuration` is auto-detected as `phpstan.neon`, `phpstan.neon.dist`, or `phpstan.dist.neon` in the project root.
+
+Use them instead of `vendor/bin/phpstan analyse`: errors come back grouped by rule, and the run is cached, so reading details does not cost a second analysis.
 
 These commands accept `--format`: `json` to parse the result, `toon` (when `helgesverre/toon` is installed) for the smallest context footprint.
 

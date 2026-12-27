@@ -17,7 +17,7 @@ composer require --dev matesofmate/rector-extension
 vendor/bin/mate init
 ```
 
-In current Mate setups, extension discovery is handled automatically after Composer install and update. Run `vendor/bin/mate discover` when you want to refresh discovery artifacts such as `mate/AGENT_INSTRUCTIONS.md`.
+In current Mate setups, extension discovery is handled automatically after Composer install and update. Run `vendor/bin/mate discover` when you want to refresh discovery.
 
 Useful Mate commands:
 

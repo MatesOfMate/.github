@@ -23,6 +23,7 @@ These commands accept `--format`: `json` to parse the result, `toon` (when `helg
 A skill is judgment, not a tool list. Mate already shows the agent every tool name, description, and parameter schema, so repeating those adds nothing. Write down what the schema cannot say:
 
 - **When to reach for these tools at all**, and which other skill covers the neighbouring case. The front matter `description` is all an agent reads before deciding, so name the situation there, not just the subject.
+- **Which command the tool replaces**, and why the tool is better. An agent keeps to the command it already knows unless the skill says otherwise.
 - **Which tool comes first**, and the cheap read-only call that should precede an expensive or writing one.
 - **How to read the result**: which field carries the answer, which values look like errors but are not, what a mode or detail level actually changes.
 - **The failure paths**: what a specific error message means, and what to do instead of retrying the same call.

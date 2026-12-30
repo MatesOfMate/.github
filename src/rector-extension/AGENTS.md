@@ -19,7 +19,7 @@ Maintain a safe, project-aware Mate extension for Rector workflows. Keep package
 
 1. update capability, discovery, runner, parser, formatter, or validation code
 2. update tests
-3. update README and `INSTRUCTIONS.md`
+3. update README and the skills
 4. run `composer test` and `composer lint`
 
 ## Commit Messages

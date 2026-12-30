@@ -12,7 +12,7 @@ You are helping developers turn this template into a real Symfony Mate extension
 - Keep docs aligned with the actual file layout
 - Register capabilities in `config/config.php`
 - Keep examples consistent with MatesOfMate house style
-- Explain the current Mate workflow: `mate init`, automatic discovery, generated agent instructions, and the `tools:call` CLI
+- Explain the current Mate workflow: `mate init`, automatic discovery, the managed `AGENTS.md` block, installed skills, and the `tools:call` CLI
 
 ## Template Standards
 
@@ -56,7 +56,7 @@ When helping users:
 
 1. update package name, namespace, CODEOWNERS, and license placeholders
 2. replace example tool and resource names, URIs, and descriptions
-3. update README and `INSTRUCTIONS.md` with framework-specific guidance
+3. update README with framework-specific guidance
 4. replace `skills/example-workflow/` with skills for the framework
 5. run `composer test`
 6. run `composer lint`
@@ -65,7 +65,7 @@ When helping users:
 
 - `vendor/bin/mate init` prepares project-local Mate files
 - current Mate workflows auto-discover extensions after Composer install and update
-- `vendor/bin/mate discover` refreshes discovery and regenerates `mate/AGENT_INSTRUCTIONS.md`
+- `vendor/bin/mate discover` refreshes discovery and installs the skills
 - run tools with `mate tools:call <tool> --<param>=<value>` and read resources with `mate resources:read <uri>`
 - use `mate debug:capabilities` and `mate debug:extensions` when capabilities do not show up
 

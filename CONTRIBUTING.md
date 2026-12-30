@@ -60,7 +60,6 @@ composer fix
 your-extension/
 ├── composer.json          # With extra.ai-mate config
 ├── README.md              # Installation & usage
-├── INSTRUCTIONS.md        # Agent guidance: when to reach for your tools
 ├── LICENSE                # MIT recommended
 ├── src/
 │   └── Capability/        # Your Mate tools
@@ -92,7 +91,6 @@ your-extension/
         "ai-mate": {
             "scan-dirs": ["src/Capability"],
             "includes": ["config/config.php"],
-            "instructions": "INSTRUCTIONS.md",
             "skills": ["skills"]
         }
     }
@@ -104,10 +102,10 @@ Mate scans `scan-dirs` for methods carrying `#[MateTool]`, `#[MateResource]`, or
 
 ### Agent Skills
 
-Every extension ships at least one skill. `INSTRUCTIONS.md` maps user intents to tool
-names; a skill carries the judgment the tool schema cannot: which tool comes first, how to
-read the payload, which values look like errors but are not, which calls write, and what to
-do instead of retrying a failed call.
+Every extension ships at least one skill, and every tool needs a mention in one of them.
+A skill carries the judgment the tool schema cannot: which command a tool replaces and why,
+which tool comes first, how to read the payload, which values look like errors but are not,
+which calls write, and what to do instead of retrying a failed call.
 
 - one directory per skill under `skills/`, holding a `SKILL.md`
 - the front matter `name` must equal the directory name, and the `description` must name the

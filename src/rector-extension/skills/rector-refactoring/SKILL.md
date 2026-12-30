@@ -5,12 +5,14 @@ description: Run Rector through Mate, inspecting the setup, previewing the refac
 
 # Rector refactoring
 
-Runs Rector through Mate's CLI with `--output-format=json`. Three tools, meant to be used in this order:
+Runs Rector through Mate's CLI with `--output-format=json`. Four tools, meant to be used in this order:
 
 - `rector-inspect` (no parameters): whether Rector is installed (`rector_installed`, `local_binary`), which config was found (`configuration`), which Composer scripts mention it, the `preferred_strategy` it would run with, and `diagnostics` naming what is missing. Runs nothing.
 - `rector-preview` (opt `path`, `configuration`, `debug`, `rulesSummary`, `mode`): the same run with `--dry-run`. Never writes.
 - `rector-run-detail` (req `id`; opt `group`, `file`, `limit`): the diffs behind a grouped preview or apply, read back from the cached run instead of running Rector again.
 - `rector-apply` (same parameters): writes the changes to disk.
+
+Use them instead of `vendor/bin/rector`: preview can never write, changes come back grouped by rule, and diffs are read from the cached run.
 
 These commands accept `--format`: `json` to parse the result, `toon` (when `helgesverre/toon` is installed) for the smallest context footprint.
 
@@ -47,4 +49,4 @@ These commands accept `--format`: `json` to parse the result, `toon` (when `helg
 - Report changed files and applied rules; do not paste full diffs back unless asked.
 
 - "Unknown run id": only the last 20 runs are kept, so it has been evicted or came from an older session. Preview again for a current id.
-- `truncated: true` on a detail response: more files matched than `limit`. Raise it or narrow with `rule`/`file`.
+- `truncated: true` on a detail response: more files matched than `limit`. Raise it or narrow with `group`/`file`.

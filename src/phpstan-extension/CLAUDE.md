@@ -10,7 +10,7 @@ This package provides PHPStan analysis tools for Symfony Mate using Mate's core 
 
 - initialize projects with `vendor/bin/mate init`
 - current Mate setups auto-discover extensions after install and update
-- `vendor/bin/mate discover` refreshes discovery and generated instruction artifacts
+- `vendor/bin/mate discover` refreshes discovery and installs the skills
 - run tools from the CLI with `vendor/bin/mate tools:call <tool> --<param>=<value>`
 - use `vendor/bin/mate debug:extensions` and `vendor/bin/mate debug:capabilities` to troubleshoot loading problems
 

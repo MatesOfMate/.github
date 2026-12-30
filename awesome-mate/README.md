@@ -143,6 +143,7 @@ Extensions for testing, static analysis, and code quality tools.
 ### Testing
 
 - [matesofmate/phpunit-extension](https://packagist.org/packages/matesofmate/phpunit-extension) - PHPUnit testing tools with test discovery and token-optimized output
+- [wickedone/infection-mate-extension](https://github.com/wickedOne/infection-mate-extension) - Infection mutation testing: run, inspect escaped mutants, and re-verify new tests
 
 <!-- Want to add your testing tool extension? Examples we'd love to see:
 - Behat - BDD testing and scenario tools
